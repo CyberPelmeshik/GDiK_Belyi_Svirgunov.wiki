@@ -1,5 +1,3 @@
-# Artem Belyi
-
 ## В этом проекте:
 + Head Front-end разработки
 
